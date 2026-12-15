@@ -1,0 +1,108 @@
+import type { Service, ServiceIcon } from "@/types/travel";
+import { img } from "./images";
+
+/** Services offered — PROVISIONAL. Confirm each with the business owner before launch. */
+export const services: Service[] = [
+  {
+    slug: "tailor-made-india-tours",
+    name: "Tailor-Made India Tours",
+    summary: "Journeys designed around your interests, pace and travel dates.",
+    description: "Tell us what you hope to see and feel. We plan a private route, hotels and experiences, and refine it with you until it is right.",
+    points: ["Personal itinerary planning", "Revisions until you are happy", "Single point of contact"],
+    icon: "map",
+    image: img("svc-tailor-made"),
+  },
+  {
+    slug: "rajasthan-travel-packages",
+    name: "Rajasthan Travel Packages",
+    summary: "Sample journeys through Rajasthan, ready to adapt.",
+    description: "Start from one of our sample itineraries and shape it to fit — more time here, a different hotel there.",
+    points: ["Heritage cities and desert routes", "Flexible durations", "Private throughout"],
+    icon: "landmark",
+    image: img("svc-rajasthan"),
+  },
+  {
+    slug: "private-car-and-driver",
+    name: "Private Car and Driver",
+    summary: "Comfortable air-conditioned cars with experienced drivers.",
+    description: "Travel between cities at your own pace, stopping where you like. Vehicle size is chosen to suit your group and luggage.",
+    points: ["Air-conditioned vehicles", "Drivers familiar with the routes", "Flexible stops along the way"],
+    icon: "car",
+    image: img("svc-car"),
+  },
+  {
+    slug: "airport-pickup-and-drop",
+    name: "Airport Pickup and Drop",
+    summary: "A calm arrival and an easy departure.",
+    description: "We meet you on arrival and take you straight to your hotel, and get you to the airport or station on time when you leave.",
+    points: ["Meet and greet on arrival", "Flight tracking for delays", "Station transfers too"],
+    icon: "plane",
+    image: img("svc-airport"),
+  },
+  {
+    slug: "hotel-booking-assistance",
+    name: "Hotel Booking Assistance",
+    summary: "Heritage havelis, palace hotels and comfortable stays.",
+    description: "We recommend places to stay that match your style and budget, and handle the reservations for you.",
+    points: ["Heritage and boutique hotels", "Options for every budget", "Special requests handled"],
+    icon: "bed",
+    image: img("svc-hotels"),
+  },
+  {
+    slug: "tour-guide-assistance",
+    name: "Tour Guide Assistance",
+    summary: "Knowledgeable English-speaking local guides.",
+    description: "Licensed local guides help you understand what you are seeing. Guides in other languages can be requested, subject to availability.",
+    points: ["English-speaking guides", "Other languages on request", "Specialist guides for food, craft or history"],
+    icon: "compass",
+    image: img("svc-guides"),
+  },
+  {
+    slug: "family-and-group-travel",
+    name: "Family and Group Travel",
+    summary: "Trips planned around everyone in your group.",
+    description: "Multi-generational families, friends travelling together or small private groups — we plan pace, rooms and vehicles to suit.",
+    points: ["Child-friendly pacing", "Connecting rooms where available", "Larger vehicles for groups"],
+    icon: "users",
+    image: img("svc-family"),
+  },
+  {
+    slug: "luxury-and-heritage-travel",
+    name: "Luxury and Heritage Travel",
+    summary: "Palace stays and private experiences.",
+    description: "For travellers who want the finest stays and the most personal experiences, planned with attention to every detail.",
+    points: ["Palace and luxury hotels", "Private dinners and experiences", "Unhurried itineraries"],
+    icon: "crown",
+    image: img("svc-luxury"),
+  },
+  {
+    slug: "cultural-experiences",
+    name: "Cultural Experiences",
+    summary: "Cooking, craft, music and everyday life.",
+    description: "Hands-on experiences with local people — cooking with a family, learning a craft, or a walk through a neighbourhood with a resident.",
+    points: ["Cooking sessions", "Artisan workshops", "Guided neighbourhood walks"],
+    icon: "palette",
+    image: img("svc-cultural"),
+  },
+  {
+    slug: "special-interest-tours",
+    name: "Special Interest Tours",
+    summary: "Textiles, photography, architecture, birdwatching and more.",
+    description: "Have a particular passion? We can shape a journey around it and connect you with specialists where possible.",
+    points: ["Photography-led routes", "Textile and craft journeys", "Architecture and history"],
+    icon: "sparkles",
+    image: img("svc-special"),
+  },
+];
+
+/** Homepage "Our Travel Services" list */
+export const homeServices: { name: string; icon: ServiceIcon; href: string }[] = [
+  { name: "Customised India Tour Packages", icon: "map", href: "/services#tailor-made-india-tours" },
+  { name: "Rajasthan Heritage Tours", icon: "landmark", href: "/services#rajasthan-travel-packages" },
+  { name: "Private Car and Driver Services", icon: "car", href: "/services#private-car-and-driver" },
+  { name: "Airport Transfers", icon: "plane", href: "/services#airport-pickup-and-drop" },
+  { name: "Hotel and Heritage Stay Assistance", icon: "bed", href: "/services#hotel-booking-assistance" },
+  { name: "Local Tour Guides", icon: "compass", href: "/services#tour-guide-assistance" },
+  { name: "Group and Family Tours", icon: "users", href: "/services#family-and-group-travel" },
+  { name: "Wildlife and Adventure Tours", icon: "trees", href: "/packages?category=wildlife-and-nature" },
+];
